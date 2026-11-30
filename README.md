@@ -9,6 +9,8 @@
 
 以上 PDF 为本项目对应论文的仓库内副本，便于与代码、实验输出和方法说明一同查看。
 
+**[复现指南](REPOSITORY_GUIDE.md) · [最终证据审计](experiments/final_evidence_audit_summary.md) · [论文源与历史归档](deliverables/README.md)**
+
 ## 问题
 
 通过 SiC 衬底上外延层的 FTIR 反射光谱，反演外延层厚度。核心挑战：色散效应、多光束干涉、多角度数据融合。
